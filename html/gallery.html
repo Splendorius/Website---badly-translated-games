@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badly translated videogames</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="../img/icon.png" type="image/gif" sizes="16x16">
+</head>
+<body>
+<header>
+
+<a href="../index.html">
+    <img id="logo" src="../img/Logo.png" alt="Logo"></img>
+    <h5 id="title">Badly translated videogames</h5>
+</a>
+
+</header>
+
+    <nav id="myTopnav">
+            <a href="../html/text.html">Bad Text</a>
+            <a href="../html/videos.html">Video Gallery</a>
+            <a class="active" href="../html/gallery.html">Other Examples</a>
+            <a href="../html/about.html">About me</a>
+            <a href="../html/contact.html">Contact</a>
+            <a href="javascript:void(0);" class="icon" onclick="nav_responsive()">☰</a>
+        </nav>
+<body>
+
+  <div style="text-align:center">
+    <span class="dot" onclick="currentSlide(1)"></span> 
+    <span class="dot" onclick="currentSlide(2)"></span> 
+    <span class="dot" onclick="currentSlide(3)"></span> 
+    <span class="dot" onclick="currentSlide(4)"></span> 
+    <span class="dot" onclick="currentSlide(5)"></span> 
+  </div>
+
+  <div class="slideshow-container">
+    <div class="mySlides fade">
+      <div class="numbertext">1 / 5</div>
+      <img src="../img/ff7-this-guy-are-sick.png" style="width:100%">
+      <div class="text">Final Fantasy VII [PSX] - 1997</div>
+    </div>
+    
+    <div class="mySlides fade">
+      <div class="numbertext">2 / 5</div>
+      <img src="../img/bousou-tokyuu.png" style="width:100%">
+      <div class="text">Stop the Express [MSX] - 1983</div>
+    </div>
+    
+    <div class="mySlides fade">
+      <div class="numbertext">3 / 5</div>
+      <img src="../img/harvest-moon1.png" style="width:100%">
+      <div class="text">Harvest Moon [SNES] - 1997</div>
+    </div>
+    
+    <div class="mySlides fade">
+      <div class="numbertext">4 / 5</div>
+      <img src="../img/samurai-shodown-iv-victoly.png" style="width:100%">
+      <div class="text">Samurai Shodown IV [Arcade] - 1996</div>
+    </div>
+
+    <div class="mySlides fade">
+      <div class="numbertext">5 / 5</div>
+      <img src="../img/robotrek-snes1.png" style="width:100%">
+      <div class="text">Robotrek [SNES] - 1994</div>
+    </div>
+
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    
+    </div>
+    <br>
+    
+       <footer>Copyright by Piotr Katolik 2020 &copy;</footer>
+
+       <script src="../js/script.js"></script> 
+       <script>window.onload = ready;</script>
+
+</body>
+</html>

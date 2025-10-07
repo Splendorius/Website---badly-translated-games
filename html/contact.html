@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badly translated videogames</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="icon" href="../img/icon.png" type="image/gif" sizes="16x16">
+</head>
+<body>
+<header>
+
+<a href="../index.html">
+    <img id="logo" src="../img/Logo.png" alt="Logo"></img>
+    <h5 id="title">Badly translated videogames</h5>
+</a>
+
+</header>
+    <nav id="myTopnav">       
+            <a href="../html/text.html">Bad Text</a>
+            <a href="../html/videos.html">Video Gallery</a>
+            <a href="../html/gallery.html">Other Examples</a>
+            <a href="../html/about.html">About me</a>
+            <a class="active" href="../html/contact.html">Contact</a>
+            <a href="javascript:void(0);" class="icon" onclick="nav_responsive()">☰</a>
+        </nav>
+        <div class="row">
+
+<article id="contact_web">
+
+    <p>Subscribe to get update on website</p>
+	<form  action="../php/action.php" method="POST" onsubmit="alert_subscribe()">
+        <input name="field1" type="email" /> <br>
+        <input type="submit" name="submit" value="Send">
+    </form>  
+    <p>Or just send me a mail here</p>
+    <a id="mail_adress" href="mailto:test@test.com">test@test.com</a>
+</article>
+
+<aside>
+    <img id="contact" src="../img/contact.png" alt="contact"></img>
+
+
+<a href="https://www.facebook.com/" target="_blank" class="fa fa-facebook"></a> <br>
+<a href="https://twitter.com/" target="_blank" class="fa fa-twitter"> </a>
+
+</aside>
+
+</div>
+       <footer>Copyright by Piotr Katolik 2020 &copy;</footer>
+       <script src="../js/script.js"></script> 
+</body>
+</html>
